@@ -1,0 +1,7 @@
+{
+  "influenza": 0,
+  "coronavirus": 1,
+  "hiv": 2,
+  "ebola": 3,
+  "rhinovirus": 4
+}
